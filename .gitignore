@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Chrome profile
+chrome_profile/
+
+# Backups (不上传)
+*.backup
+extract_backup_*.py
+
+# Screenshots
+*.png
+*.jpg
+screenshots/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
