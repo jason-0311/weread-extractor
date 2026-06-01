@@ -6,9 +6,20 @@ __pycache__/
 # Chrome profile
 chrome_profile/
 
+# Config (contains personal data)
+config.json
+
 # Backups (不上传)
 *.backup
 extract_backup_*.py
+extract.backup.py
+
+# Logs & diagnostics (不上传)
+*.log
+diagnose_*.py
+
+# Virtual environment
+.venv/
 
 # Screenshots
 *.png

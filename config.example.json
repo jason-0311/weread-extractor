@@ -1,0 +1,9 @@
+{
+  "base_dir": "你的输出根目录",
+  "book_titles": [
+    "书名1",
+    "书名2"
+  ],
+  "chrome_profile": "chrome_profile",
+  "completed_books": []
+}
